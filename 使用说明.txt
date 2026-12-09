@@ -1,4 +1,4 @@
-WhatsApp Translator for Mac — v0.4.2 / build 402
+WhatsApp Translator for Mac — v0.4.3 / build 403
 WhatsApp 翻译助手：简体中文 / English / Español / Français / Deutsch
 
 安装（中文）
