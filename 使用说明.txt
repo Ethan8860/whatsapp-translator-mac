@@ -1,24 +1,23 @@
 WhatsApp Translator for Mac — v0.4.4 / build 404
-WhatsApp 翻译助手：简体中文 / English / Español / Français / Deutsch
+WhatsApp 翻译助手（Mac）
 
 安装（中文）
 1. 适用 Apple Silicon Mac、macOS 26 或更新版本、原生 WhatsApp 客户端。
 2. 将 WhatsApp Bilingual.app 拖到 Applications，从“应用程序”打开。
-3. 选择界面语言、阅读与输入语言、回复目标语言。这三项可以分别设置。
+3. 界面语言、阅读与输入语言、回复目标语言可分别设置。翻译支持简体中文、英语、西班牙语、法语、日语、葡萄牙语、德语和意大利语。
 4. 在系统设置中为 WhatsApp Bilingual 开启辅助功能；若没有条目，点 + 选择应用程序里的助手。
 5. 按设置页下载缺少的所选语言包，首次下载需连接 Apple。可勾选登录启动。
 6. 点击“开始使用 WhatsApp”，打开聊天，在 WhatsApp 原输入框写回复。停笔 5 秒后转换，检查后手动发送。
 
 日常使用
 - 阅读与输入语言：收到的消息译成此语言；也用于识别你写草稿的语言。
-- 顶部 中文 / EN / ES：回复目标。与输入语言相同时不转换。
+- 在聊天上方选择回复目标语言。与输入语言相同时，草稿保持原样。
 - 撤销：恢复此条原始草稿；未暂停时停笔 5 秒会重新翻译。暂停助手可留出措辞时间。
 - 翻译面板自动贴边、可收起；切到其他应用时隐藏。菜单栏可重新打开。
 - 原文对照用于核对；实时内容只覆盖已加载消息，更早记录可导入 WhatsApp 文本导出文件。
-- 菜单“检查更新”：匿名访问 GitHub，发现新版可查看下载页。目前不自动安装，也不后台提醒。
 
 更新与卸载
-更新前退出助手，将新版替换到原 Applications 路径。设置和自动启动保留。
+在「更多 → 检查更新」查看是否有新版。手动更新时，先退出助手，再用 GitHub Releases 下载的新版替换「应用程序」里的原应用，保留原名称和路径。保留原名称和路径可保留设置和自动启动。
 签名变化后可能需在系统权限中移除旧条目，再添加当前助手。
 卸载前在设置中取消登录启动，退出助手，再删除应用和对应权限条目。
 
@@ -32,10 +31,10 @@ WhatsApp 翻译助手：简体中文 / English / Español / Français / Deutsch
 English quick start
 1. Requires Apple Silicon, macOS 26+, and native WhatsApp for Mac.
 2. Drag WhatsApp Bilingual.app into Applications and launch it.
-3. Select interface, reading/input and reply languages independently (Chinese, English, Spanish).
+3. Set the interface, reading/input, and reply languages independently. Translation supports Simplified Chinese, English, Spanish, French, Japanese, Portuguese, German, and Italian.
 4. Grant Accessibility permission in System Settings. Download missing Apple language packs; initial downloads require internet access. Optionally enable launch at login.
 5. Open a chat and write directly in WhatsApp in your selected input language. Pause typing for 5 seconds to translate. Review and send manually: the assistant never sends messages.
 Undo restores the current original draft. It translates again after 5 seconds unless paused. Matching input/reply languages leave drafts unchanged.
-More > Check for Updates checks public GitHub releases anonymously and can open the release page. Automatic installation/background notifications are not yet available. Quit and replace the app in Applications to update; preserve its name/path and settings. A new signature may require refreshing Accessibility permission.
+To check for a new version, open More → Check for Updates. To update manually, quit the assistant, then replace the app in Applications with the new version from GitHub Releases. Keep the same app name and location. A new signature may require refreshing Accessibility permission.
 The app is not Developer ID signed or notarized. Contact IT if blocked; do not disable macOS security. Translation runs locally; chats are not uploaded. Apple provides language packs, GitHub provides releases. Review important translations. Live reading covers loaded text; import exports for older history. Image/audio contents and other platforms/clients are unsupported.
 Independent project, not affiliated with WhatsApp or Meta.
