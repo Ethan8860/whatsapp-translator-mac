@@ -6,9 +6,9 @@
 
 A companion for the native WhatsApp desktop app, using Apple's on-device translation. No translation API key or per-request fees. **v0.4.4 · build 404**.
 
-## What’s new
+## What’s new in v0.4.4
 
-Manage offline languages in searchable Ready and Available lists. Downloaded languages appear in all three selectors. See [release notes](https://github.com/Ethan8860/whatsapp-translator-mac/releases/tag/v0.4.4) for details.
+English message text now translates when a link label runs directly into a URL. The URL stays unchanged. See [release notes](https://github.com/Ethan8860/whatsapp-translator-mac/releases/tag/v0.4.4) for details.
 
 ## Choose your languages
 
@@ -17,6 +17,8 @@ Manage offline languages in searchable Ready and Available lists. Downloaded lan
 - **Reply language:** the language your draft should become. Open the reply selector above the conversation. Options use the current interface language. If it matches your input language, drafts stay unchanged.
 
 The eight translation languages are Simplified Chinese, English, Spanish, French, Japanese, Portuguese, German and Italian.
+
+Manage offline language packs in the searchable Ready and Available lists. Downloaded languages appear in all three selectors.
 
 ## How it works
 
@@ -40,9 +42,9 @@ The app is locally signed, without Apple Developer ID signing or notarization. m
 
 ## Updates
 
-Open **More → Check for Updates**. The check anonymously reads public GitHub release information. If a newer version is available, choose **Download and Update**. The assistant verifies the installer and restarts.
+To check for a new version, open **More → Check for Updates**. To update manually, quit the assistant, then replace the app in Applications with the new version from GitHub Releases. Keep the same app name and location.
 
-To install this release from v0.3.0, quit the assistant and replace the app in Applications. Keep the same installed application name/path to retain settings and launch-at-login behavior. macOS may require refreshing its Accessibility permission after a signature change.
+Use the manual steps when upgrading from v0.3.0. Keeping the same app name and location preserves your settings and launch-at-login preference. macOS may require refreshing its Accessibility permission after a signature change.
 
 ## Privacy and limits
 
